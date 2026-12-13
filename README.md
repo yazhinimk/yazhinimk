@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Yazhini M.K.
 
-<!--
-**yazhinimk/yazhinimk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a **Electronics and Communication Engineering student** passionate about **Software Development, Problem-Solving, and Emerging Technologies**. I enjoy exploring new technologies, building projects, and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning **C++, Java, and Data Structures & Algorithms**, while exploring **Artificial Intelligence, Machine Learning, and Full-Stack Development**. My areas of interest include **Software Development, AI-powered Applications, Database Management Systems, and Hackathons**.
+
+## Technical Skills
+**Programming Languages:** C++, Java, Python
+
+**Areas of Interest:** Data Structures & Algorithms, Artificial Intelligence, Machine Learning, Full-Stack Development, Database Management Systems.
+
+**Tools & Technologies:** Git, GitHub, VS Code, MySQL, MATLAB, GNU Octave.
+
+## Projects & Interests
+
+Interested in building **AI-powered applications**, developing **software projects**, participating in **Hackathons and Technical Innovation Challenges** and exploring real-world applications of emerging technologies.
+
+Learning every day. Building one project at a time.
